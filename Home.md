@@ -1,1 +1,1 @@
-Welcome to the kimyulong wiki!
+정리하고 기록하는 공간입니다.
