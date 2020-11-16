@@ -1,10 +1,10 @@
     [kakao-WAS-02:root]/root>#df -h
     Filesystem Size Used Avail Use% Mounted on
     /dev/sda4  424G 135G 268G 34% /
-`tmpfs       16G    0  16G  0% /dev/shm`  
-`/dev/sda2  380M  70M 290M 20% /boot`  
-`/dev/sda1  400M 280K 400M 1% /boot/efi`  
-`[kakao-WAS-02:root]/root>#`  
+    tmpfs       16G    0  16G  0% /dev/shm
+    /dev/sda2  380M  70M 290M 20% /boot
+    /dev/sda1  400M 280K 400M 1% /boot/efi
+    [kakao-WAS-02:root]/root>#  
 df -h 명령어를 입력하면 현재 사용가능한 용량과 전체 용량을 알 수 있다.  
 50%가 넘어가면 안되므로 삭제 해줘야 한다.  
 웬만하면(95% 이상) log 파일을 삭제해주면 된다.
